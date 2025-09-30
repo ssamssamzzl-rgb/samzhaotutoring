@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sam Zhao Tutoring — SAT Preparation Experts</title>
+  <meta name="description" content="Sam Zhao Tutoring: Focused SAT tutoring with proven strategies, practice tests, and expert guidance." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#2563eb;
+      --accent-2:#1e3a8a;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      --max-width:1100px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#071021 0%, #071827 60%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 20px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{width:100%;max-width:var(--max-width)}
+
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;font-weight:700}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:10px 16px;border-radius:10px;color:white;text-decoration:none;font-weight:700}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-bottom:28px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:var(--radius);box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    h1{font-size:34px;margin:0 0 12px}
+    p.lead{color:var(--muted);margin:0 0 20px}
+    .features{display:flex;gap:12px;flex-wrap:wrap}
+    .pill{background:var(--glass);padding:8px 12px;border-radius:999px;font-weight:600;color:var(--muted)}
+
+    .signup{background:linear-gradient(180deg,#071827, #06101a);padding:20px;border-radius:12px}
+    .signup label{display:block;font-size:13px;margin-bottom:6px;color:var(--muted)}
+    .input, textarea, select{width:100%;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    .row{display:flex;gap:10px}
+    .btn{display:inline-block;padding:12px 16px;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;font-weight:700;border:none;cursor:pointer}
+
+    section{margin-bottom:28px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px}
+    .card h3{margin:0 0 8px}
+    .muted{color:var(--muted);font-size:14px}
+
+    footer{display:flex;justify-content:space-between;align-items:center;padding-top:18px;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted)}
+
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr;}
+      .grid-3{grid-template-columns:1fr}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <a class="brand" href="#" aria-label="Sam Zhao Tutoring home">
+        <div class="logo">SZ</div>
+        <div>
+          <div style="font-weight:700">Sam Zhao Tutoring</div>
+          <div class="muted" style="font-size:12px">Focused SAT Prep That Delivers</div>
+        </div>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#tutors">Tutor</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="cta" href="#contact">Book a free consult</a>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Expert SAT tutoring. Proven score improvement.</h1>
+        <p class="lead">One-on-one SAT preparation with personalized strategies, practice tests, and ongoing progress tracking. Build confidence and achieve your best possible score.</p>
+        <div class="features" aria-hidden="true">
+          <div class="pill">Math</div>
+          <div class="pill">Reading</div>
+          <div class="pill">Writing & Language</div>
+          <div class="pill">Test Strategies</div>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+          <a class="btn" href="#contact">Schedule free consult</a>
+          <a style="color:var(--muted);font-weight:700;text-decoration:none" href="#pricing">View pricing →</a>
+        </div>
+
+        <div style="margin-top:18px;font-size:14px" class="muted">All sessions are personalized, with timed practice and detailed score reports.</div>
+      </div>
+
+      <aside class="signup" aria-labelledby="signup-title">
+        <h3 id="signup-title" style="margin:0 0 8px">Quick sign-up</h3>
+        <form id="leadForm" onsubmit="handleSubmit(event)">
+          <label for="name">Full name</label>
+          <input id="name" class="input" required placeholder="Jane Doe" />
+
+          <label for="email" style="margin-top:8px">Email</label>
+          <input id="email" type="email" class="input" required placeholder="you@example.com" />
+
+          <label for="subject" style="margin-top:8px">SAT focus area</label>
+          <select id="subject" class="input">
+            <option>Math</option>
+            <option>Reading</option>
+            <option>Writing & Language</option>
+            <option>Full SAT Prep</option>
+          </select>
+
+          <label for="phone" style="margin-top:8px">Phone number</label>
+          <input id="phone" type="tel" class="input" required placeholder="(555) 123-4567" />
+
+          <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
+            <button class="btn" type="submit">Get started</button>
+            <button type="button" class="pill" onclick="document.getElementById('leadForm').reset()">Reset</button>
+          </div>
+        </form>
+      </aside>
+    </section>
+
+    <section id="services">
+      <h2 style="margin-top:0">Services we offer</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>One-on-one SAT Tutoring</h3>
+          <p class="muted">Targeted sessions focusing on student weaknesses with structured lesson plans and timed drills.</p>
+        </div>
+        <div class="card">
+          <h3>Practice Test Reviews</h3>
+          <p class="muted">Full-length SAT practice exams with detailed feedback and strategy adjustments.</p>
+        </div>
+        <div class="card">
+          <h3>Score Improvement Plans</h3>
+          <p class="muted">Customized study schedules and strategies designed to maximize score gains in limited time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tutors">
+      <h2>Meet your tutor</h2>
+      <div class="card">
+        <h3>Sam Zhao — SAT Specialist</h3>
+        <div class="muted">High school student at Homestead High School.</div>
+        <p style="margin-top:8px" class="muted">Achieved a 1520 on the SAT and now helps peers reach their full potential through proven strategies and guidance.</p>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <div class="card" style="flex:1;min-width:220px">
+          <h3>Single session</h3>
+          <div class="muted">90-minute SAT session</div>
+          <div style="margin-top:8px;font-weight:700">$120</div>
+        </div>
+        <div class="card" style="flex:1;min-width:220px">
+          <h3>Package — 10 sessions</h3>
+          <div class="muted">Best value + practice test reviews</div>
+          <div style="margin-top:8px;font-weight:700">$1000</div>
+        </div>
+        <div class="card" style="flex:1;min-width:220px">
+          <h3>Practice Test Review</h3>
+          <div class="muted">Full-length SAT exam analysis</div>
+          <div style="margin-top:8px;font-weight:700">$150</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact & booking</h2>
+      <div class="card" style="display:grid;grid-template-columns:1fr 320px;gap:16px">
+        <div>
+          <p class="muted">Ready to raise your SAT score? Send a message or request a free consult to get started.</p>
+
+          <form onsubmit="handleContact(event)">
+            <label for="cname">Name</label>
+            <input id="cname" class="input" required />
+
+            <label for="cemail" style="margin-top:8px">Email</label>
+            <input id="cemail" type="email" class="input" required />
+
+            <label for="cmessage" style="margin-top:8px">Message</label>
+            <textarea id="cmessage" rows="5" class="input" placeholder="Tell us about your SAT goals and availability..."></textarea>
+
+            <div style="margin-top:10px"><button class="btn" type="submit">Send message</button></div>
+          </form>
+
+          <div id="contactResult" aria-live="polite" style="margin-top:12px;color:var(--muted)"></div>
+        </div>
+
+        <aside style="padding:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:8px">
+          <h4 style="margin:0">Hours & location</h4>
+          <div class="muted" style="margin-top:6px">Online tutoring available worldwide. Hours: Mon–Sat 8am–8pm</div>
+
+          <h4 style="margin-top:12px">Email</h4>
+          <div class="muted">ssamssamzzl@gmail.com</div>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Sam Zhao Tutoring</div>
+      <div class="muted">Focused SAT Prep • <a style="color:var(--muted);text-decoration:underline" href="#contact">Contact us</a></div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const subject = document.getElementById('subject').value;
+      const phone = document.getElementById('phone').value;
+
+      // Store client number in localStorage
+      let clients = JSON.parse(localStorage.getItem('clients')) || [];
+      clients.push({ name, email, subject, phone, date: new Date().toISOString() });
+      localStorage.setItem('clients', JSON.stringify(clients));
+
+      const body = encodeURIComponent(`Hi --\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\nSAT Focus: ${subject}\n\nPlease contact to schedule a free consult.`);
+      window.location.href = `mailto:ssamssamzzl@gmail.com?subject=New SAT consult request from ${encodeURIComponent(name)}&body=${body}`;
+    }
+
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('cname').value;
+      const el = document.getElementById('contactResult');
+      el.textContent = 'Thanks ' + name.split(' ')[0] + '! Your message has been prepared — normally this would be sent to our tutoring team.';
+      document.getElementById('cmessage').value = '';
+    }
+  </script>
+</body>
+</html>
